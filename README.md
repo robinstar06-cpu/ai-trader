@@ -1,21 +1,21 @@
 # AI Crypto Trader (demogeld)
 
-_Laatst bijgewerkt: 03-12-2026 04:01_
+_Laatst bijgewerkt: 03-12-2026 04:31_
 
 | | |
 |---|---|
-| Waarde portefeuille | **$7,852.47** |
+| Waarde portefeuille | **$7,852.86** |
 | Cash | $4,865.65 (62%) |
-| Rendement AI sinds 14-10-2026 13:02 | **-21.48%** |
-| Ter vergelijking: gewoon BTC vasthouden | -28.87% |
-| Verschil | +7.39% |
+| Rendement AI sinds 14-10-2026 13:02 | **-21.47%** |
+| Ter vergelijking: gewoon BTC vasthouden | -28.85% |
+| Verschil | +7.38% |
 | Doel periode 2 (t/m 09-12-2026) | **+20%** |
 | Rendement deze periode | **-8.29%** |
 | Gehaalde mijlpalen | nog geen |
-| Daling vanaf de top ($10,000) | -21.48% |
+| Daling vanaf de top ($10,000) | -21.47% |
 | Model | geen (AI niet bereikbaar) |
 | Fear & Greed Index ([alternative.me](https://alternative.me/crypto/fear-and-greed-index/)) | 13 (Extreme Fear) |
-| Kronos-voorspelling | 30 munten in 243s, 3 overgeslagen (tijdslimiet); richting op 4u goed: 54% (n=1520, 50% = gokken) |
+| Kronos-voorspelling | 30 munten (berekend om 04:01); richting op 4u goed: 54% (n=1520, 50% = gokken) |
 
 ## Strategie van de AI (sinds 17-11-2026 00:31)
 
@@ -38,10 +38,10 @@ _De aanpak werkte op periodeniveau: -5,27% tegen -12,16% voor BTC, dus het afbou
 
 | Munt | Waarde | % | Winst/verlies | Doel | Kronos 12u | Reden AI |
 |---|---|---|---|---|---|---|
-| BTC/USD | $2,217.17 | 28.2% | -20.9% | 28.2% | +0.3% (67% omhoog) |  |
-| ETH/USD | $369.83 | 4.7% | -9.3% | 4.7% | +0.0% (33% omhoog) |  |
-| SOL/USD | $241.84 | 3.1% | -1.7% | 3.1% | -0.8% (17% omhoog) |  |
-| XRP/USD | $157.98 | 2.0% | -4.1% | 2.0% | -0.1% (17% omhoog) |  |
+| BTC/USD | $2,217.61 | 28.2% | -20.9% | 28.2% | +0.3% (67% omhoog) |  |
+| ETH/USD | $370.11 | 4.7% | -9.2% | 4.7% | +0.0% (33% omhoog) |  |
+| SOL/USD | $241.75 | 3.1% | -1.8% | 3.1% | -0.8% (17% omhoog) |  |
+| XRP/USD | $157.74 | 2.0% | -4.3% | 2.0% | -0.1% (17% omhoog) |  |
 
 ## Orders deze run
 
@@ -57,6 +57,7 @@ Geen orders (verdeling blijft gelijk).
 
 | Tijd | Waarde | Rendement | BTC vasthouden | Orders |
 |---|---|---|---|---|
+| 03-12-2026 04:31 | $7,853 | -21.47% | -28.85% | 0 |
 | 03-12-2026 04:01 | $7,852 | -21.48% | -28.87% | 0 |
 | 03-12-2026 03:31 | $7,857 | -21.43% | -28.83% | 0 |
 | 03-12-2026 03:01 | $7,863 | -21.37% | -28.64% | 0 |
@@ -68,7 +69,6 @@ Geen orders (verdeling blijft gelijk).
 | 03-12-2026 00:01 | $7,848 | -21.52% | -29.13% | 0 |
 | 02-12-2026 23:31 | $7,852 | -21.48% | -28.87% | 0 |
 | 02-12-2026 23:01 | $7,848 | -21.52% | -29.02% | 0 |
-| 02-12-2026 22:31 | $7,865 | -21.35% | -28.69% | 0 |
 
 ---
 Volledig logboek: [`data/equity.csv`](data/equity.csv) en [`data/decisions.csv`](data/decisions.csv).
