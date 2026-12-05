@@ -1,21 +1,21 @@
 # AI Crypto Trader (demogeld)
 
-_Laatst bijgewerkt: 05-12-2026 00:31_
+_Laatst bijgewerkt: 05-12-2026 01:01_
 
 | | |
 |---|---|
-| Waarde portefeuille | **$7,191.27** |
-| Cash | $4,865.65 (68%) |
-| Rendement AI sinds 14-10-2026 13:02 | **-28.09%** |
-| Ter vergelijking: gewoon BTC vasthouden | -46.55% |
-| Verschil | +18.46% |
+| Waarde portefeuille | **$7,208.93** |
+| Cash | $4,865.65 (67%) |
+| Rendement AI sinds 14-10-2026 13:02 | **-27.91%** |
+| Ter vergelijking: gewoon BTC vasthouden | -45.10% |
+| Verschil | +17.18% |
 | Doel periode 2 (t/m 09-12-2026) | **+20%** |
-| Rendement deze periode | **-16.01%** |
+| Rendement deze periode | **-15.81%** |
 | Gehaalde mijlpalen | nog geen |
-| Daling vanaf de top ($10,000) | -28.09% |
+| Daling vanaf de top ($10,000) | -27.91% |
 | Model | geen (AI niet bereikbaar) |
-| Fear & Greed Index ([alternative.me](https://alternative.me/crypto/fear-and-greed-index/)) | 6 (Extreme Fear) |
-| Kronos-voorspelling | 33 munten (berekend om 00:01); richting op 4u goed: 43% (n=1518, 50% = gokken) |
+| Fear & Greed Index ([alternative.me](https://alternative.me/crypto/fear-and-greed-index/)) | 9 (Extreme Fear) |
+| Kronos-voorspelling | 33 munten in 199s; richting op 4u goed: 42% (n=1521, 50% = gokken) |
 
 ## Strategie van de AI (sinds 17-11-2026 00:31)
 
@@ -38,10 +38,10 @@ _De aanpak werkte op periodeniveau: -5,27% tegen -12,16% voor BTC, dus het afbou
 
 | Munt | Waarde | % | Winst/verlies | Doel | Kronos 12u | Reden AI |
 |---|---|---|---|---|---|---|
-| BTC/USD | $1,694.40 | 23.6% | -39.6% | 23.6% | +14.8% (100% omhoog) |  |
-| ETH/USD | $315.94 | 4.4% | -22.5% | 4.4% | +15.5% (100% omhoog) |  |
-| SOL/USD | $195.06 | 2.7% | -20.7% | 2.7% | +23.1% (100% omhoog) |  |
-| XRP/USD | $120.22 | 1.7% | -27.0% | 1.7% | +17.1% (100% omhoog) |  |
+| BTC/USD | $1,708.64 | 23.7% | -39.1% | 23.7% | +15.7% (100% omhoog) |  |
+| ETH/USD | $314.38 | 4.4% | -22.9% | 4.4% | +13.9% (100% omhoog) |  |
+| SOL/USD | $195.67 | 2.7% | -20.5% | 2.7% | +19.4% (100% omhoog) |  |
+| XRP/USD | $124.58 | 1.7% | -24.4% | 1.7% | +16.1% (100% omhoog) |  |
 
 ## Orders deze run
 
@@ -57,6 +57,7 @@ Geen orders (verdeling blijft gelijk).
 
 | Tijd | Waarde | Rendement | BTC vasthouden | Orders |
 |---|---|---|---|---|
+| 05-12-2026 01:01 | $7,209 | -27.91% | -45.10% | 0 |
 | 05-12-2026 00:31 | $7,191 | -28.09% | -46.55% | 0 |
 | 05-12-2026 00:01 | $7,208 | -27.92% | -45.02% | 0 |
 | 04-12-2026 23:31 | $7,333 | -26.67% | -42.37% | 0 |
@@ -68,7 +69,6 @@ Geen orders (verdeling blijft gelijk).
 | 04-12-2026 20:31 | $7,404 | -25.96% | -40.77% | 0 |
 | 04-12-2026 20:01 | $7,384 | -26.16% | -41.21% | 0 |
 | 04-12-2026 19:31 | $7,422 | -25.78% | -40.13% | 0 |
-| 04-12-2026 19:01 | $7,412 | -25.88% | -40.22% | 0 |
 
 ---
 Volledig logboek: [`data/equity.csv`](data/equity.csv) en [`data/decisions.csv`](data/decisions.csv).
