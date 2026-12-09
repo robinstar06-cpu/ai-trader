@@ -1,21 +1,21 @@
 # AI Crypto Trader (demogeld)
 
-_Laatst bijgewerkt: 09-12-2026 13:01_
+_Laatst bijgewerkt: 09-12-2026 13:31_
 
 | | |
 |---|---|
-| Waarde portefeuille | **$7,344.23** |
+| Waarde portefeuille | **$7,355.76** |
 | Cash | $4,865.65 (66%) |
-| Rendement AI sinds 14-10-2026 13:02 | **-26.56%** |
-| Ter vergelijking: gewoon BTC vasthouden | -41.73% |
-| Verschil | +15.17% |
+| Rendement AI sinds 14-10-2026 13:02 | **-26.44%** |
+| Ter vergelijking: gewoon BTC vasthouden | -41.35% |
+| Verschil | +14.91% |
 | Doel periode 3 (t/m 06-01-2027) | **+20%** |
-| Rendement deze periode | **+0.00%** |
+| Rendement deze periode | **+0.16%** |
 | Gehaalde mijlpalen | nog geen |
-| Daling vanaf de top ($10,000) | -26.56% |
+| Daling vanaf de top ($10,000) | -26.44% |
 | Model | geen (AI niet bereikbaar) |
 | Fear & Greed Index ([alternative.me](https://alternative.me/crypto/fear-and-greed-index/)) | 5 (Extreme Fear) |
-| Kronos-voorspelling | 30 munten in 242s, 3 overgeslagen (tijdslimiet); richting op 4u goed: 50% (n=1531, 50% = gokken) |
+| Kronos-voorspelling | 30 munten (berekend om 13:01); richting op 4u goed: 50% (n=1531, 50% = gokken) |
 
 ## Strategie van de AI (sinds 17-11-2026 00:31)
 
@@ -38,10 +38,10 @@ _De aanpak werkte op periodeniveau: -5,27% tegen -12,16% voor BTC, dus het afbou
 
 | Munt | Waarde | % | Winst/verlies | Doel | Kronos 12u | Reden AI |
 |---|---|---|---|---|---|---|
-| BTC/USD | $1,815.48 | 24.7% | -35.2% | 24.7% | -2.2% (17% omhoog) |  |
-| ETH/USD | $320.90 | 4.4% | -21.3% | 4.4% | -0.8% (50% omhoog) |  |
-| SOL/USD | $207.17 | 2.8% | -15.8% | 2.8% | -0.4% (50% omhoog) |  |
-| XRP/USD | $135.04 | 1.8% | -18.0% | 1.8% | -2.3% (0% omhoog) |  |
+| BTC/USD | $1,823.29 | 24.8% | -35.0% | 24.8% | -2.2% (17% omhoog) |  |
+| ETH/USD | $323.19 | 4.4% | -20.7% | 4.4% | -0.8% (50% omhoog) |  |
+| SOL/USD | $208.25 | 2.8% | -15.4% | 2.8% | -0.4% (50% omhoog) |  |
+| XRP/USD | $135.38 | 1.8% | -17.8% | 1.8% | -2.3% (0% omhoog) |  |
 
 ## Orders deze run
 
@@ -49,7 +49,6 @@ Geen orders (verdeling blijft gelijk).
 
 ## Meldingen
 
-- Periode 2 afgerond met -14.2%. Nieuwe periode gestart.
 - Geen bruikbaar AI-antwoord: niets gedaan (veilige standaard).
 - AI-fout: z-ai/glm-5.3: HTTP 410 bij POST https://integrate.api.nvidia.com/v1/chat/completions: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'z-ai/glm-5.3' has reached its end of life on 2026-10-28T0
 - AI-fout: deepseek-ai/deepseek-v4.1-flash: HTTP 410 bij POST https://integrate.api.nvidia.com/v1/chat/completions: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of l
@@ -58,6 +57,7 @@ Geen orders (verdeling blijft gelijk).
 
 | Tijd | Waarde | Rendement | BTC vasthouden | Orders |
 |---|---|---|---|---|
+| 09-12-2026 13:31 | $7,356 | -26.44% | -41.35% | 0 |
 | 09-12-2026 13:01 | $7,344 | -26.56% | -41.73% | 0 |
 | 09-12-2026 12:31 | $7,349 | -26.51% | -41.59% | 0 |
 | 09-12-2026 12:01 | $7,347 | -26.53% | -41.66% | 0 |
@@ -69,7 +69,6 @@ Geen orders (verdeling blijft gelijk).
 | 09-12-2026 09:01 | $7,329 | -26.71% | -42.16% | 0 |
 | 09-12-2026 08:31 | $7,332 | -26.68% | -42.09% | 0 |
 | 09-12-2026 08:01 | $7,300 | -27.00% | -42.80% | 0 |
-| 09-12-2026 07:31 | $7,299 | -27.01% | -42.87% | 0 |
 
 ---
 Volledig logboek: [`data/equity.csv`](data/equity.csv) en [`data/decisions.csv`](data/decisions.csv).
