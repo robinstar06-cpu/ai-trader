@@ -1436,44 +1436,6 @@
   "review_assessment": "De aanpak werkte op periodeniveau: -5,27% tegen -12,16% voor BTC, dus het afbouwen naar ~50% blootstelling in bevestigd risk-off heeft echt kapitaal beschermd. In dit specifieke venster deed ik het echter nipt slechter dan BTC (-0,56% vs -0,26%) puur omdat de alt-sleeve (SOL/XRP/LINK) harder zakte dan BTC, terwijl de acht vrijwel identieke beslissingen samen ~0,0% opleverden — geen schade, maar ook geen vooruitgang. Het doel van +20% is in dit bear-regime met deze exposure niet realistisch; outperformance versus BTC vasthouden is het haalbare doel.",
   "kronos_log": [
     {
-      "t": "2026-12-13T05:00:00+00:00",
-      "f": {
-        "BTC/USD": 0.43,
-        "XRP/USD": 0.07,
-        "ETH/USD": 0.03,
-        "SOL/USD": 0.01,
-        "LTC/USD": 0.55,
-        "PAXG/USD": -0.26,
-        "UNI/USD": -1.02,
-        "LINK/USD": -0.26,
-        "AVAX/USD": -0.2,
-        "PEPE/USD": 14.71,
-        "AAVE/USD": 0.29,
-        "ADA/USD": 0.16,
-        "BAT/USD": -0.09,
-        "BCH/USD": -0.3,
-        "DOT/USD": -0.97,
-        "HYPE/USD": 0.0,
-        "SUSHI/USD": -0.6,
-        "SKY/USD": -0.64,
-        "BONK/USD": 26.76,
-        "GRT/USD": -0.86,
-        "DOGE/USD": -0.54,
-        "XTZ/USD": -0.43,
-        "ARB/USD": -1.2,
-        "SHIB/USD": -1.93,
-        "CRV/USD": -0.74,
-        "FIL/USD": -0.11,
-        "LDO/USD": -0.47,
-        "ONDO/USD": 0.82,
-        "POL/USD": 0.08,
-        "RENDER/USD": -0.68,
-        "TRUMP/USD": 0.53,
-        "WIF/USD": -0.75,
-        "YFI/USD": -0.36
-      }
-    },
-    {
       "t": "2026-12-13T06:00:00+00:00",
       "f": {
         "BTC/USD": -0.27,
@@ -3663,191 +3625,247 @@
         "ONDO/USD": 0.34,
         "POL/USD": 1.42
       }
+    },
+    {
+      "t": "2026-12-15T17:00:00+00:00",
+      "f": {
+        "BTC/USD": 0.22,
+        "ETH/USD": 0.03,
+        "SOL/USD": 0.74,
+        "XRP/USD": 0.11,
+        "PAXG/USD": -0.38,
+        "DOT/USD": -0.23,
+        "LINK/USD": 0.05,
+        "UNI/USD": -0.89,
+        "ADA/USD": 0.19,
+        "DOGE/USD": 0.74,
+        "LDO/USD": 0.62,
+        "AAVE/USD": 0.45,
+        "AVAX/USD": 0.4,
+        "LTC/USD": -0.2,
+        "BCH/USD": 0.67,
+        "HYPE/USD": -0.81,
+        "GRT/USD": 0.03,
+        "XTZ/USD": 1.11,
+        "RENDER/USD": 1.99,
+        "BONK/USD": 39.97,
+        "CRV/USD": 0.65,
+        "PEPE/USD": -2.21,
+        "FIL/USD": 0.57,
+        "WIF/USD": 5.02,
+        "ARB/USD": -0.6,
+        "TRUMP/USD": -0.97,
+        "BAT/USD": -0.43,
+        "SUSHI/USD": -0.31,
+        "SHIB/USD": 24.59,
+        "ONDO/USD": 0.32,
+        "POL/USD": 2.48,
+        "SKY/USD": -0.63,
+        "YFI/USD": 0.5
+      }
     }
   ],
   "kronos_last": {
-    "bar_t": "2026-12-15T16:00:00+00:00",
-    "time": "2026-12-15T17:01:29.677762+00:00",
+    "bar_t": "2026-12-15T17:00:00+00:00",
+    "time": "2026-12-15T18:01:16.185874+00:00",
     "fc": {
       "BTC/USD": {
-        "k4h": 0.055,
-        "up4h": 50,
-        "k12h": 0.169,
-        "up12h": 50
+        "k4h": 0.218,
+        "up4h": 67,
+        "k12h": 0.058,
+        "up12h": 67
       },
       "ETH/USD": {
-        "k4h": 0.849,
+        "k4h": 0.027,
         "up4h": 67,
-        "k12h": 1.934,
+        "k12h": 0.878,
         "up12h": 83
       },
       "SOL/USD": {
-        "k4h": 0.201,
-        "up4h": 67,
-        "k12h": 0.545,
+        "k4h": 0.739,
+        "up4h": 100,
+        "k12h": 1.035,
         "up12h": 83
       },
       "XRP/USD": {
-        "k4h": -0.165,
-        "up4h": 17,
-        "k12h": 0.234,
-        "up12h": 67
-      },
-      "PAXG/USD": {
-        "k4h": -0.05,
+        "k4h": 0.111,
         "up4h": 50,
-        "k12h": -0.105,
+        "k12h": 0.07,
         "up12h": 50
       },
+      "PAXG/USD": {
+        "k4h": -0.377,
+        "up4h": 0,
+        "k12h": -0.541,
+        "up12h": 0
+      },
       "DOT/USD": {
-        "k4h": -0.221,
+        "k4h": -0.229,
         "up4h": 33,
-        "k12h": -1.127,
-        "up12h": 33
+        "k12h": -1.183,
+        "up12h": 0
       },
       "LINK/USD": {
-        "k4h": 0.277,
+        "k4h": 0.047,
         "up4h": 67,
-        "k12h": 2.042,
-        "up12h": 100
+        "k12h": 0.533,
+        "up12h": 83
       },
       "UNI/USD": {
-        "k4h": -0.537,
-        "up4h": 33,
-        "k12h": -1.31,
+        "k4h": -0.892,
+        "up4h": 50,
+        "k12h": -2.174,
         "up12h": 17
       },
       "ADA/USD": {
-        "k4h": 0.469,
-        "up4h": 100,
-        "k12h": 1.162,
-        "up12h": 100
+        "k4h": 0.192,
+        "up4h": 33,
+        "k12h": 0.846,
+        "up12h": 83
       },
       "DOGE/USD": {
-        "k4h": 0.222,
+        "k4h": 0.74,
         "up4h": 67,
-        "k12h": 0.759,
-        "up12h": 83
+        "k12h": 0.899,
+        "up12h": 67
       },
       "LDO/USD": {
-        "k4h": 0.762,
-        "up4h": 83,
-        "k12h": 0.366,
-        "up12h": 83
-      },
-      "LTC/USD": {
-        "k4h": 0.0,
-        "up4h": 50,
-        "k12h": -0.238,
-        "up12h": 33
+        "k4h": 0.623,
+        "up4h": 100,
+        "k12h": 0.756,
+        "up12h": 100
       },
       "AAVE/USD": {
-        "k4h": -0.521,
+        "k4h": 0.448,
         "up4h": 50,
-        "k12h": -1.537,
-        "up12h": 33
-      },
-      "AVAX/USD": {
-        "k4h": -0.988,
-        "up4h": 17,
-        "k12h": -0.295,
-        "up12h": 33
-      },
-      "BCH/USD": {
-        "k4h": -1.054,
-        "up4h": 17,
-        "k12h": -1.433,
+        "k12h": -0.698,
         "up12h": 17
       },
+      "AVAX/USD": {
+        "k4h": 0.403,
+        "up4h": 67,
+        "k12h": 0.446,
+        "up12h": 67
+      },
+      "LTC/USD": {
+        "k4h": -0.204,
+        "up4h": 50,
+        "k12h": -0.061,
+        "up12h": 50
+      },
+      "BCH/USD": {
+        "k4h": 0.669,
+        "up4h": 67,
+        "k12h": -0.079,
+        "up12h": 50
+      },
       "HYPE/USD": {
-        "k4h": -0.412,
+        "k4h": -0.812,
         "up4h": 17,
-        "k12h": -0.377,
+        "k12h": -0.843,
         "up12h": 33
       },
       "GRT/USD": {
-        "k4h": 0.241,
-        "up4h": 67,
-        "k12h": 1.596,
+        "k4h": 0.03,
+        "up4h": 33,
+        "k12h": 1.588,
         "up12h": 83
       },
       "XTZ/USD": {
-        "k4h": -0.01,
-        "up4h": 67,
-        "k12h": 1.952,
+        "k4h": 1.109,
+        "up4h": 100,
+        "k12h": 4.437,
         "up12h": 100
       },
       "RENDER/USD": {
-        "k4h": 0.865,
-        "up4h": 83,
-        "k12h": 3.129,
+        "k4h": 1.987,
+        "up4h": 100,
+        "k12h": 4.349,
         "up12h": 100
       },
       "BONK/USD": {
-        "k4h": 25.426,
-        "up4h": 83,
-        "k12h": -13.296,
-        "up12h": 67
-      },
-      "PEPE/USD": {
-        "k4h": 5.501,
-        "up4h": 83,
-        "k12h": -27.162,
-        "up12h": 17
+        "k4h": 39.966,
+        "up4h": 100,
+        "k12h": -8.115,
+        "up12h": 50
       },
       "CRV/USD": {
-        "k4h": 0.887,
-        "up4h": 100,
-        "k12h": 1.417,
+        "k4h": 0.649,
+        "up4h": 67,
+        "k12h": 1.441,
         "up12h": 100
       },
+      "PEPE/USD": {
+        "k4h": -2.21,
+        "up4h": 50,
+        "k12h": -50.821,
+        "up12h": 33
+      },
       "FIL/USD": {
-        "k4h": 1.159,
-        "up4h": 100,
-        "k12h": 3.509,
+        "k4h": 0.57,
+        "up4h": 67,
+        "k12h": 3.762,
         "up12h": 100
       },
       "WIF/USD": {
-        "k4h": 3.646,
+        "k4h": 5.018,
         "up4h": 100,
-        "k12h": 9.818,
+        "k12h": 11.62,
         "up12h": 100
       },
       "ARB/USD": {
-        "k4h": -0.322,
-        "up4h": 17,
-        "k12h": -0.155,
+        "k4h": -0.596,
+        "up4h": 33,
+        "k12h": -0.318,
         "up12h": 33
       },
       "TRUMP/USD": {
-        "k4h": -0.492,
+        "k4h": -0.972,
         "up4h": 33,
-        "k12h": 0.293,
-        "up12h": 50
+        "k12h": -0.633,
+        "up12h": 17
       },
       "BAT/USD": {
-        "k4h": -0.861,
-        "up4h": 33,
-        "k12h": -0.673,
+        "k4h": -0.427,
+        "up4h": 50,
+        "k12h": -0.736,
         "up12h": 33
       },
       "SUSHI/USD": {
-        "k4h": 0.009,
-        "up4h": 67,
-        "k12h": -0.889,
-        "up12h": 17
+        "k4h": -0.308,
+        "up4h": 50,
+        "k12h": -0.404,
+        "up12h": 50
+      },
+      "SHIB/USD": {
+        "k4h": 24.587,
+        "up4h": 100,
+        "k12h": -8.81,
+        "up12h": 50
       },
       "ONDO/USD": {
-        "k4h": 0.335,
+        "k4h": 0.32,
         "up4h": 50,
-        "k12h": 2.391,
+        "k12h": 1.606,
         "up12h": 100
       },
       "POL/USD": {
-        "k4h": 1.418,
+        "k4h": 2.477,
         "up4h": 100,
-        "k12h": 3.991,
+        "k12h": 3.886,
         "up12h": 100
+      },
+      "SKY/USD": {
+        "k4h": -0.631,
+        "up4h": 17,
+        "k12h": -0.501,
+        "up12h": 33
+      },
+      "YFI/USD": {
+        "k4h": 0.503,
+        "up4h": 67,
+        "k12h": 0.919,
+        "up12h": 67
       }
     }
   },
