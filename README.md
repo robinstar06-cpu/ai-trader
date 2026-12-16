@@ -1,21 +1,21 @@
 # AI Crypto Trader (demogeld)
 
-_Laatst bijgewerkt: 16-12-2026 18:31_
+_Laatst bijgewerkt: 16-12-2026 19:01_
 
 | | |
 |---|---|
-| Waarde portefeuille | **$7,070.37** |
+| Waarde portefeuille | **$7,055.81** |
 | Cash | $4,865.65 (69%) |
-| Rendement AI sinds 14-10-2026 13:02 | **-29.30%** |
-| Ter vergelijking: gewoon BTC vasthouden | -48.58% |
-| Verschil | +19.28% |
+| Rendement AI sinds 14-10-2026 13:02 | **-29.44%** |
+| Ter vergelijking: gewoon BTC vasthouden | -48.82% |
+| Verschil | +19.37% |
 | Doel periode 3 (t/m 06-01-2027) | **+20%** |
-| Rendement deze periode | **-3.73%** |
+| Rendement deze periode | **-3.93%** |
 | Gehaalde mijlpalen | nog geen |
-| Daling vanaf de top ($10,000) | -29.30% |
+| Daling vanaf de top ($10,000) | -29.44% |
 | Model | geen (AI niet bereikbaar) |
 | Fear & Greed Index ([alternative.me](https://alternative.me/crypto/fear-and-greed-index/)) | 6 (Extreme Fear) |
-| Kronos-voorspelling | 33 munten (berekend om 18:01); richting op 4u goed: 49% (n=1528, 50% = gokken) |
+| Kronos-voorspelling | 33 munten in 158s; richting op 4u goed: 48% (n=1532, 50% = gokken) |
 
 ## Strategie van de AI (sinds 17-11-2026 00:31)
 
@@ -38,10 +38,10 @@ _De aanpak werkte op periodeniveau: -5,27% tegen -12,16% voor BTC, dus het afbou
 
 | Munt | Waarde | % | Winst/verlies | Doel | Kronos 12u | Reden AI |
 |---|---|---|---|---|---|---|
-| BTC/USD | $1,606.12 | 22.7% | -42.7% | 22.7% | +4.7% (100% omhoog) |  |
-| ETH/USD | $292.96 | 4.1% | -28.1% | 4.1% | +5.8% (100% omhoog) |  |
-| SOL/USD | $182.76 | 2.6% | -25.7% | 2.6% | +2.1% (100% omhoog) |  |
-| XRP/USD | $122.88 | 1.7% | -25.4% | 1.7% | +3.3% (100% omhoog) |  |
+| BTC/USD | $1,594.98 | 22.6% | -43.1% | 22.6% | +5.0% (100% omhoog) |  |
+| ETH/USD | $293.30 | 4.2% | -28.0% | 4.2% | +5.7% (100% omhoog) |  |
+| SOL/USD | $180.48 | 2.6% | -26.7% | 2.6% | +4.5% (100% omhoog) |  |
+| XRP/USD | $121.40 | 1.7% | -26.3% | 1.7% | +4.1% (100% omhoog) |  |
 
 ## Orders deze run
 
@@ -57,6 +57,7 @@ Geen orders (verdeling blijft gelijk).
 
 | Tijd | Waarde | Rendement | BTC vasthouden | Orders |
 |---|---|---|---|---|
+| 16-12-2026 19:01 | $7,056 | -29.44% | -48.82% | 0 |
 | 16-12-2026 18:31 | $7,070 | -29.30% | -48.58% | 0 |
 | 16-12-2026 18:01 | $7,069 | -29.31% | -48.52% | 0 |
 | 16-12-2026 17:31 | $7,057 | -29.43% | -48.79% | 0 |
@@ -68,7 +69,6 @@ Geen orders (verdeling blijft gelijk).
 | 16-12-2026 14:31 | $7,123 | -28.77% | -47.39% | 0 |
 | 16-12-2026 14:01 | $7,136 | -28.64% | -47.07% | 0 |
 | 16-12-2026 13:31 | $7,136 | -28.64% | -47.07% | 0 |
-| 16-12-2026 13:01 | $7,127 | -28.73% | -47.35% | 0 |
 
 ---
 Volledig logboek: [`data/equity.csv`](data/equity.csv) en [`data/decisions.csv`](data/decisions.csv).
