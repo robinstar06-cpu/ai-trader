@@ -1,21 +1,21 @@
 # AI Crypto Trader (demogeld)
 
-_Laatst bijgewerkt: 01-01-2027 09:31_
+_Laatst bijgewerkt: 01-01-2027 10:01_
 
 | | |
 |---|---|
-| Waarde portefeuille | **$7,399.98** |
+| Waarde portefeuille | **$7,400.23** |
 | Cash | $4,865.65 (66%) |
 | Rendement AI sinds 14-10-2026 13:02 | **-26.00%** |
 | Ter vergelijking: gewoon BTC vasthouden | -40.78% |
-| Verschil | +14.78% |
+| Verschil | +14.79% |
 | Doel periode 3 (t/m 06-01-2027) | **+20%** |
 | Rendement deze periode | **+0.76%** |
 | Gehaalde mijlpalen | nog geen |
 | Daling vanaf de top ($10,000) | -26.00% |
 | Model | geen (AI niet bereikbaar) |
 | Fear & Greed Index ([alternative.me](https://alternative.me/crypto/fear-and-greed-index/)) | 19 (Extreme Fear) |
-| Kronos-voorspelling | 33 munten (berekend om 09:01); richting op 4u goed: 53% (n=1525, 50% = gokken) |
+| Kronos-voorspelling | 30 munten in 241s, 3 overgeslagen (tijdslimiet); richting op 4u goed: 53% (n=1527, 50% = gokken) |
 
 ## Strategie van de AI (sinds 17-11-2026 00:31)
 
@@ -38,10 +38,10 @@ _De aanpak werkte op periodeniveau: -5,27% tegen -12,16% voor BTC, dus het afbou
 
 | Munt | Waarde | % | Winst/verlies | Doel | Kronos 12u | Reden AI |
 |---|---|---|---|---|---|---|
-| BTC/USD | $1,846.20 | 24.9% | -34.1% | 24.9% | +0.3% (50% omhoog) |  |
-| ETH/USD | $356.99 | 4.8% | -12.4% | 4.8% | -0.5% (17% omhoog) |  |
-| SOL/USD | $204.65 | 2.8% | -16.8% | 2.8% | -0.2% (50% omhoog) |  |
-| XRP/USD | $126.49 | 1.7% | -23.2% | 1.7% | -0.0% (67% omhoog) |  |
+| BTC/USD | $1,846.00 | 24.9% | -34.2% | 24.9% | -0.2% (17% omhoog) |  |
+| ETH/USD | $356.99 | 4.8% | -12.4% | 4.8% | +0.5% (67% omhoog) |  |
+| SOL/USD | $205.15 | 2.8% | -16.6% | 2.8% | +0.6% (67% omhoog) |  |
+| XRP/USD | $126.44 | 1.7% | -23.3% | 1.7% | +0.0% (33% omhoog) |  |
 
 ## Orders deze run
 
@@ -57,6 +57,7 @@ Geen orders (verdeling blijft gelijk).
 
 | Tijd | Waarde | Rendement | BTC vasthouden | Orders |
 |---|---|---|---|---|
+| 01-01-2027 10:01 | $7,400 | -26.00% | -40.78% | 0 |
 | 01-01-2027 09:31 | $7,400 | -26.00% | -40.78% | 0 |
 | 01-01-2027 09:01 | $7,400 | -26.00% | -40.76% | 0 |
 | 01-01-2027 08:31 | $7,394 | -26.06% | -40.87% | 0 |
@@ -68,7 +69,6 @@ Geen orders (verdeling blijft gelijk).
 | 01-01-2027 05:31 | $7,389 | -26.11% | -41.01% | 0 |
 | 01-01-2027 05:01 | $7,391 | -26.09% | -41.00% | 0 |
 | 01-01-2027 04:31 | $7,393 | -26.07% | -40.88% | 0 |
-| 01-01-2027 04:01 | $7,393 | -26.07% | -40.87% | 0 |
 
 ---
 Volledig logboek: [`data/equity.csv`](data/equity.csv) en [`data/decisions.csv`](data/decisions.csv).
